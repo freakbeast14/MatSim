@@ -22,7 +22,7 @@ MatSim Analytics is designed for engineers and material scientists to:
 
 ## Website
 
-- https://matsimapp.onrender.com
+- https://matsim.onrender.com
 
 ## Architecture
 
